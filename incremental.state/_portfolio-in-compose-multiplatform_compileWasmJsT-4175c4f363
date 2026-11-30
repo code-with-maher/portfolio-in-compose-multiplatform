@@ -1,5 +1,5 @@
 {
-    "codeVersion": "0.15.0-dev-4654",
+    "codeVersion": "0.15.0-dev-4666",
     "inputValues": {
         "kotlin.settings": "{\"compilerVersion\":\"2.5.0-RC\",\"languageVersion\":null,\"apiVersion\":null,\"compileIncrementally\":true,\"allWarningsAsErrors\":false,\"suppressWarnings\":false,\"explicitApi\":\"Disable\",\"debug\":null,\"optimization\":null,\"verbose\":false,\"progressiveMode\":false,\"linkerOptions\":[],\"languageFeatures\":[],\"optIns\":[],\"storeJavaParameterNames\":false,\"freeCompilerArgs\":[],\"compilerPlugins\":[{\"id\":\"androidx.compose.compiler.plugins.kotlin\",\"options\":[{\"name\":\"generateFunctionKeyMetaAnnotations\",\"value\":\"true\"},{\"name\":\"sourceInformation\",\"value\":\"true\"}],\"coordinates\":{\"groupId\":\"org.jetbrains.kotlin\",\"artifactId\":\"kotlin-compose-compiler-plugin-embeddable\",\"version\":\"2.5.0-RC\"}}]}",
         "plugins.config": "[{\"id\":\"androidx.compose.compiler.plugins.kotlin\",\"options\":[{\"name\":\"generateFunctionKeyMetaAnnotations\",\"value\":\"true\"},{\"name\":\"sourceInformation\",\"value\":\"true\"}],\"coordinates\":{\"groupId\":\"org.jetbrains.kotlin\",\"artifactId\":\"kotlin-compose-compiler-plugin-embeddable\",\"version\":\"2.5.0-RC\"}}]",
@@ -112,7 +112,7 @@
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/build/generated/portfolio-in-compose-multiplatform/commonTest/src/compose/resources/accessors": "MISSING",
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/build/generated/portfolio-in-compose-multiplatform/wasmJsTest/src/compose/resources/accessors": "MISSING",
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/build/generated/portfolio-in-compose-multiplatform/webTest/src/compose/resources/accessors": "MISSING",
-        "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/build/tasks/_portfolio-in-compose-multiplatform_compileWasmJs/portfolio-in-compose-multiplatform.klib": "size 39935 mtime 2026-11-25T09:54:49.846731103Z mode 420 owner runner group runner",
+        "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/build/tasks/_portfolio-in-compose-multiplatform_compileWasmJs/portfolio-in-compose-multiplatform.klib": "size 39935 mtime 2026-11-30T20:43:01.765906779Z mode 420 owner runner group runner",
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/test": "MISSING",
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/test@wasmJs": "MISSING",
         "/home/runner/work/portfolio-in-compose-multiplatform/portfolio-in-compose-multiplatform/test@web": "MISSING"
