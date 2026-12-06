@@ -1,0 +1,9 @@
+Kotlin Toolchain version 0.16.0-dev-4689 (3deb787, 2026-12-04)
+running on Linux 7.0.0-1020-azure jvm arch amd64
+
+00:07.134 INFO  :portfolio-in-compose-multiplatform:compileWasmJs Slf4jExtensionsKt         Compiling module 'portfolio-in-compose-multiplatform' for platform 'wasmJs'...
+00:07.140 INFO  :portfolio-in-compose-multiplatform:compileWasmJs Slf4jExtensionsKt         Compiling module 'portfolio-in-compose-multiplatform' for platform 'wasmJs'...
+00:10.298 INFO  :portfolio-in-compose-multiplatform:npmInstallWasmJsTest Slf4jExtensionsKt         pnpm install completed successfully
+00:10.356 INFO  :portfolio-in-compose-multiplatform:npmInstallWasmJs Slf4jExtensionsKt         pnpm install completed successfully
+00:15.005 INFO  :portfolio-in-compose-multiplatform:compileWasmJs MessagesKt                Compilation successful for 'portfolio-in-compose-multiplatform' [wasmJs]
+00:15.029 INFO  :portfolio-in-compose-multiplatform:linkWasmJsRelease Slf4jExtensionsKt         Linking wasmJs executable for module 'portfolio-in-compose-multiplatform'...

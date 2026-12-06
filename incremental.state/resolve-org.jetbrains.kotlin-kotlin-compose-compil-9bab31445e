@@ -1,0 +1,15 @@
+{
+    "codeVersion": "0.16.0-dev-4689",
+    "inputValues": {},
+    "inputFiles": [],
+    "inputFilesState": {},
+    "outputValues": {},
+    "outputFiles": [
+        "/home/runner/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-compose-compiler-plugin-embeddable/2.5.0/kotlin-compose-compiler-plugin-embeddable-2.5.0.jar"
+    ],
+    "outputFilesState": {
+        "/home/runner/.cache/JetBrains/Kotlin/.m2.cache/org/jetbrains/kotlin/kotlin-compose-compiler-plugin-embeddable/2.5.0/kotlin-compose-compiler-plugin-embeddable-2.5.0.jar": "size 879051 mtime 2026-12-06T14:42:02.092166565Z mode 420 owner runner group runner"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
